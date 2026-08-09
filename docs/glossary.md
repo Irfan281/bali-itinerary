@@ -11,3 +11,6 @@
 | **Note** | Collapsible "Catatan" panel with side-info from the PDF (bus route, backup cafes, travel times). |
 | **Progress** | Percentage of activities checked off, computed per day and for the whole trip. |
 | **Theme** | Light/dark visual mode; chosen via toggle, follows system preference on first visit. |
+| **Ticket** | Button linking to a reservation document (pesawat, hotel, Kecak, Toya Devasya) hosted on Google Drive. |
+| **Info & Foto** | Collapsible panel per place containing its description, 5-photo gallery, and side-notes. |
+| **Gallery** | The 5-image grid inside Info & Foto (1 hero image + 2×2); tap an image to open full-size. |
