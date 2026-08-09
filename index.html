@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#fafaf7">
+  <meta name="description" content="Tracker itinerary Bali 15–18 Agustus 2026 untuk kamu & teman.">
+  <title>Bali • 15–18 Agustus 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <div class="brand-text">
+          <span class="brand-name">Bali Trip</span>
+          <span class="brand-date">15–18 Agu 2026</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="overall" id="overallWrap" aria-live="polite">
+          <span class="overall-pct" id="overallPct">0%</span>
+          <span class="overall-label">selesai</span>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11Z"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="topbar-progress">
+      <div class="progress-track"><div class="progress-fill" id="overallBar"></div></div>
+    </div>
+  </header>
+
+  <main class="wrap" id="app">
+
+    <section class="hero">
+      <p class="hero-kicker">Itinerary &nbsp;·&nbsp; 4 hari di Pulau Dewata</p>
+      <h1 class="hero-title">Bali, <em>Agustus 2026</em></h1>
+      <p class="hero-sub">Dari Jakarta terbang ke Ngurah Rai — Kintamani, Ubud, Uluwatu, lalu pulang.</p>
+      <div class="hero-stats" id="heroStats">
+        <div class="stat"><span class="stat-num" id="statTotal">0</span><span class="stat-cap">kegiatan</span></div>
+        <div class="stat"><span class="stat-num" id="statDone">0</span><span class="stat-cap">selesai</span></div>
+        <div class="stat"><span class="stat-num" id="statCost">—</span><span class="stat-cap">est. biaya</span></div>
+      </div>
+    </section>
+
+    <div class="days" id="days"></div>
+
+    <footer class="foot">
+      <p>Dibuat untuk perjalanan kamu & teman. <span id="footReset" class="link-plain">Reset progres</span> · data tersimpan di ponsel ini.</p>
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

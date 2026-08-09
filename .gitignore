@@ -1,0 +1,7 @@
+# Source PDF (data already extracted into app.js)
+Itinerary Bali 15 - 18 Agustus 2026 - Itinerary.pdf
+
+# Dependencies / test artifacts
+node_modules/
+package-lock.json
+.DS_Store
